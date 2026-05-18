@@ -1,0 +1,16 @@
+[
+  {
+    "id": "activity-1776363485201-46983ba8",
+    "type": "donations",
+    "title": "Donation record created",
+    "detail": "Kunal sharma",
+    "createdAt": "2026-04-16T18:18:05.202Z"
+  },
+  {
+    "id": "activity-1776363018596-161348fc",
+    "type": "auth",
+    "title": "Admin signed in",
+    "detail": "admin@aews.org",
+    "createdAt": "2026-04-16T18:10:18.596Z"
+  }
+]

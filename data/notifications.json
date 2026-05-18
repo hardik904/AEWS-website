@@ -1,0 +1,11 @@
+[
+  {
+    "id": "notification-1776363485203-7849290e",
+    "channel": "email",
+    "recipient": "contact@aews.org",
+    "subject": "New Donation Record",
+    "body": "Name: Kunal sharma\nAmount: 1\nPhone: 2345678891",
+    "status": "queued",
+    "createdAt": "2026-04-16T18:18:05.203Z"
+  }
+]
