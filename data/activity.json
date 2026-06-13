@@ -1,5 +1,19 @@
 [
   {
+    "id": "activity-1780648310349-8636fe6e",
+    "type": "auth",
+    "title": "Admin signed out",
+    "detail": "admin@aews.org",
+    "createdAt": "2026-06-05T08:31:50.349Z"
+  },
+  {
+    "id": "activity-1780648261324-44790fd8",
+    "type": "auth",
+    "title": "Admin signed in",
+    "detail": "admin@aews.org",
+    "createdAt": "2026-06-05T08:31:01.324Z"
+  },
+  {
     "id": "activity-1776363485201-46983ba8",
     "type": "donations",
     "title": "Donation record created",
