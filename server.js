@@ -1,5 +1,7 @@
 'use strict';
 
+require('dotenv').config();
+
 var http = require('http');
 var fs = require('fs');
 var path = require('path');
@@ -753,5 +755,5 @@ var server = http.createServer(function(req, res) {
 
 server.listen(PORT, function() {
   console.log('AEWS platform running at http://localhost:' + PORT);
-  console.log('Admin login: ' + auth.DEFAULT_ADMIN_EMAIL + ' / ' + auth.DEFAULT_ADMIN_PASSWORD);
+  console.log('Default admin account loaded.');
 });

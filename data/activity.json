@@ -1,5 +1,33 @@
 [
   {
+    "id": "activity-1781329448185-0a620f75",
+    "type": "auth",
+    "title": "Admin signed in",
+    "detail": "admin@aews.org",
+    "createdAt": "2026-06-13T05:44:08.185Z"
+  },
+  {
+    "id": "activity-1781329438004-0a5e7f54",
+    "type": "donations",
+    "title": "Donation record created",
+    "detail": "unknown",
+    "createdAt": "2026-06-13T05:43:58.004Z"
+  },
+  {
+    "id": "activity-1781329339153-c4569596",
+    "type": "media",
+    "title": "Media uploaded",
+    "detail": "check",
+    "createdAt": "2026-06-13T05:42:19.153Z"
+  },
+  {
+    "id": "activity-1781329279871-d42f7ed7",
+    "type": "auth",
+    "title": "Admin signed in",
+    "detail": "admin@aews.org",
+    "createdAt": "2026-06-13T05:41:19.871Z"
+  },
+  {
     "id": "activity-1780648310349-8636fe6e",
     "type": "auth",
     "title": "Admin signed out",

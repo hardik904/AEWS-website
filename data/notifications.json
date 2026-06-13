@@ -7,5 +7,14 @@
     "body": "Name: Kunal sharma\nAmount: 1\nPhone: 2345678891",
     "status": "queued",
     "createdAt": "2026-04-16T18:18:05.203Z"
+  },
+  {
+    "id": "notification-1781329438005-62649b2f",
+    "channel": "email",
+    "recipient": "hardiksingh9044@gmail.com",
+    "subject": "New Donation Record",
+    "body": "Name: unknown\nAmount: 1\nPhone: 7905042175",
+    "status": "queued",
+    "createdAt": "2026-06-13T05:43:58.005Z"
   }
 ]
